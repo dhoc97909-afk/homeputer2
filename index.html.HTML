@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>תשלום מאובטח - הומפיוטר</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #ffffff; /* רקע בהיר */
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: #f8f9fa; /* כותרת בהירה */
+      color: #2c3e50;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+    header h1 {
+      font-size: 20px;
+      margin: 0;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: row;
+      background: #fdfdfd;
+    }
+    .right, .left {
+      height: 100%;
+    }
+    .right {
+      width: 33%; /* שליש מסך */
+      border-left: 1px solid #e0e0e0; /* קו מפריד עדין */
+    }
+    .left {
+      width: 67%; /* שני שלישים מסך */
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+    }
+    .embed-wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      box-shadow: 0 2px 8px 0 rgba(63,69,81,0.1);
+      border-radius: 8px;
+    }
+    .embed-wrapper iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>תשלום מאובטח - הומפיוטר</h1>
+  </header>
+
+  <main> <!-- צד ימין: אתר Matara --> <div class="right"> <iframe src="https://www.matara.pro/nedarimplus/online/?mosad=7011337"></iframe> </div>
+
+    <!-- צד שמאל: Canva Embed -->
+    <div class="left">
+      <div class="embed-wrapper">
+        <iframe loading="lazy"
+          src="https://www.canva.com/design/DAGxAwi0UZA/4w5ObQ-raviWAaevI84PMA/view?embed"
+          allowfullscreen allow="fullscreen">
+        </iframe>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
